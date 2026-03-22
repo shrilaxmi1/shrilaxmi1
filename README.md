@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm shrilaxmi1</h1>
 <h3 align="center">Aspiring Developer from India</h3>
-
+<img src="https://www.istockphoto.com/vector/90s-retro-vaporwave-aesthetics-digital-screen-user-interface-cute-old-computer-ui-gm1383447162-443370985"alt="">
 - 🔭 I’m currently working on **RaithaMitra:An Explainable AI-Based Agricultural Advisory System for Kannda Farmers Using NLP and Computer Vision**
 
 - 🌱 I’m currently learning **python, dsa,**
